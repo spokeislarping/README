@@ -33,7 +33,7 @@
 <div align="middle">
 <p align="middle">
 
- [<img width="150" align="left" alt="image" src="https://github.com/user-attachments/assets/913b9337-820d-471c-b9d6-d071018d1378" />](https://burgers02.atabook.org/) 
+ [<img width="100" align="left" alt="image" src="https://github.com/user-attachments/assets/913b9337-820d-471c-b9d6-d071018d1378" />](https://burgers02.atabook.org/) 
 <br>  
   <table>
     <tr>
