@@ -33,8 +33,7 @@
 <div align="middle">
 <p align="middle">
 
- [<img width="200" align="left" alt="image" src="https://github.com/user-attachments/assets/2c467439-5dd6-41f2-b3e7-20e0f09ea8a6" />
-](https://burgers02.atabook.org/) 
+ [<img width="200" alt="image" src="https://github.com/user-attachments/assets/913b9337-820d-471c-b9d6-d071018d1378" />](https://burgers02.atabook.org/) 
 <br>  
   <table>
     <tr>
@@ -43,8 +42,7 @@
     </tr>
   </table>
 
- [<img width="200" align="left" alt="image" src="https://github.com/user-attachments/assets/a6ac7bb0-9823-4b64-8b52-122d609b207a" />
-](https://bloodycrescentmoon.straw.page) 
+ [<img width="200" alt="image" src="https://github.com/user-attachments/assets/39a9d2c2-466c-43fc-8517-41cf0968e984" />](https://bloodycrescentmoon.straw.page) 
 
 
 
