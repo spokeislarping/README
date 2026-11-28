@@ -34,6 +34,9 @@
 <p align="middle">
 
  [<img width="50" align="left" alt="image" src="https://github.com/user-attachments/assets/913b9337-820d-471c-b9d6-d071018d1378" />](https://burgers02.atabook.org/) 
+
+  [<img width="100" align="right" alt="image" src="https://github.com/user-attachments/assets/39a9d2c2-466c-43fc-8517-41cf0968e984" />](https://bloodycrescentmoon.straw.page) 
+
 <br>  
   <table>
     <tr>
@@ -43,7 +46,7 @@
     </tr>
   </table>
 
- [<img width="100" align="right" alt="image" src="https://github.com/user-attachments/assets/39a9d2c2-466c-43fc-8517-41cf0968e984" />](https://bloodycrescentmoon.straw.page) 
+
 
 
 
