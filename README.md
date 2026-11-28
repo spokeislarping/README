@@ -43,7 +43,7 @@
     </tr>
   </table>
 
- [<img width="200" align="left" alt="image" src="https://github.com/user-attachments/assets/39a9d2c2-466c-43fc-8517-41cf0968e984" />](https://bloodycrescentmoon.straw.page) 
+ [<img width="150" align="right" alt="image" src="https://github.com/user-attachments/assets/39a9d2c2-466c-43fc-8517-41cf0968e984" />](https://bloodycrescentmoon.straw.page) 
 
 
 
