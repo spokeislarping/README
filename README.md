@@ -38,12 +38,12 @@
   <table>
     <tr>
           </td>
-      <img width="150" align="middle" alt="image" src="https://github.com/user-attachments/assets/71e7350d-dc2d-4b78-b0c2-7e5ba9127e65" />
+      <img width="100" align="middle" alt="image" src="https://github.com/user-attachments/assets/71e7350d-dc2d-4b78-b0c2-7e5ba9127e65" />
          </td>
     </tr>
   </table>
 
- [<img width="50" align="right" alt="image" src="https://github.com/user-attachments/assets/39a9d2c2-466c-43fc-8517-41cf0968e984" />](https://bloodycrescentmoon.straw.page) 
+ [<img width="100" align="right" alt="image" src="https://github.com/user-attachments/assets/39a9d2c2-466c-43fc-8517-41cf0968e984" />](https://bloodycrescentmoon.straw.page) 
 
 
 
