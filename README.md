@@ -46,4 +46,4 @@
     </tr>
   </table>
 
-![visitor badge](https://visitor-badge.glitch.me/badge?page_id=jwenjian.visitor-badge&left_color=white&right_color=red&left_text=ʚ⠀ິɞ)
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.asleep-badge&left_text=axed&left_color=%2304314e&right_color=%23a80000&format=true)
