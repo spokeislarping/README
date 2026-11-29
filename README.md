@@ -46,9 +46,3 @@
     </tr>
   </table>
 
-<div class="stat-badge">
-  <span class="badge-icon">♦</span>
-  <span class="badge-value">1</span>
-</div>
-
-
