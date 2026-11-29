@@ -46,63 +46,9 @@
     </tr>
   </table>
 
-<button class="stat-badge" id="counterBadge">
-  <span class="badge-icon">♡</span>
-  <span class="badge-value" id="counterValue">1</span>
-</button>
-
-<style>
-  .stat-badge {
-    display: inline-flex;
-    align-items: center;
-    border-radius: 6px;
-    overflow: hidden;
-    border: none;
-    padding: 0;
-    cursor: pointer;
-    font-family: sans-serif;
-    font-size: 16px;
-    font-weight: 500;
-    color: #ffffff;
-    user-select: none;
-    transition: opacity 0.15s ease;
-  }
-
-  .stat-badge:hover {
-    opacity: 0.9;
-  }
-
-  .stat-badge:active {
-    transform: scale(0.98);
-  }
-
-  .badge-icon {
-    background-color: #b30000;
-    padding: 6px 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .badge-value {
-    background-color: #a494d4;
-    padding: 6px 14px;
-  }
-</style>
-
-<script>
-  let count = 1;
-  const badge = document.getElementById('counterBadge');
-  const valueDisplay = document.getElementById('counterValue');
-
-  badge.addEventListener('click', () => {
-    count++;
-    valueDisplay.textContent = count.toLocaleString();
-  });
-</script>
-
-
-<br> 
-
+<div class="stat-badge">
+  <span class="badge-icon">♦</span>
+  <span class="badge-value">1</span>
+</div>
 
 
